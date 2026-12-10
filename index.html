@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Christmas Eve at Cornerstone</title>
+<meta name="description" content="Christmas Eve at Cornerstone Church, Bluffton SC. Thursday, Dec 24 at 3:00, 4:30 and 6:00 PM. Spanish translation at 4:30 and 6:00 PM.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Figtree:wght@400;600;700&family=Pinyon+Script&display=swap" rel="stylesheet">
+<style>
+/* VOICE: warm, reverent, inviting — a Christmas Eve invitation, not a sales page.
+   IDEA: an engraved holiday program card glowing under evergreen and candlelight.
+   PICTURE: the Christmas at Cornerstone video, edges dissolved into the evergreen night.
+   COLOUR and TYPE: evergreen #0b231e ground, gold #d6b26e accent, cream ink; Anton + Pinyon Script echo the graphic, Cormorant for headings, Figtree for reading.
+   LAYOUT: centered hero video, hanging times, photo scroller, invite card, footer. */
+:root{color-scheme:dark;--bg:#0b231e;--bg2:#0f2d27;--ink:#f6efe2;--mute:#b9c7bf;--gold:#d6b26e;--gold2:#f1d79c;--line:rgba(214,178,110,.28)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.band{padding:clamp(40px,6vw,88px) max(5vw,18px)}
+.wrap{max-width:1100px;margin:0 auto}
+h2{font:600 clamp(32px,5vw,48px)/1.05 "Cormorant Garamond",serif;margin:0 0 14px;text-wrap:balance}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 24px;border-radius:999px;font:700 16px Figtree,sans-serif;text-decoration:none;border:1px solid var(--gold);cursor:pointer;transition:transform .2s,background .2s}
+.btn.fill{background:linear-gradient(180deg,var(--gold2),var(--gold));color:#1c1606;border-color:transparent}
+.btn.line{background:transparent;color:var(--gold2)}
+.btn:hover{transform:translateY(-2px)}
+.btn:focus-visible,button:focus-visible{outline:3px solid var(--gold2);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px max(5vw,18px);background:rgba(11,35,30,.82);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.brand{font:400 26px/1 "Pinyon Script",cursive;color:var(--gold2);text-decoration:none}
+.logo{display:block;height:34px;width:auto}.flogo{height:40px;margin-bottom:6px}
+.tbtns{display:flex;gap:8px;flex:none}.sm{display:none}
+.langb{font:700 15px Figtree,sans-serif}
+@media(max-width:600px){.lg{display:none}.sm{display:inline}.logo{height:26px}.top .btn{padding:0 12px;font-size:14px}.hide-sm{display:none}.tbtns{gap:6px}}
+.top .btn{min-height:44px;padding:0 18px;font-size:15px}
+.hero{position:relative;text-align:center;padding:clamp(28px,5vw,64px) max(4vw,14px) clamp(40px,6vw,80px);background:
+ radial-gradient(ellipse at 50% 40%,rgba(11,35,30,.35),var(--bg) 75%),
+ url(bg.jpg) center/cover}
+.kicker{font:500 clamp(22px,3vw,30px)/1 "Cormorant Garamond",serif;font-style:italic;color:var(--gold2);margin:0 0 6px}
+.hero h1{font:600 clamp(44px,8vw,92px)/1 "Cormorant Garamond",serif;margin:0 0 clamp(18px,3vw,30px);letter-spacing:.01em;text-wrap:balance}
+.vid{position:relative;max-width:clamp(520px,calc((100svh - 420px) * 1.7778),980px);margin:0 auto;aspect-ratio:16/9}
+.vid video{width:100%;height:100%;object-fit:cover;display:block;
+ -webkit-mask-image:radial-gradient(ellipse 78% 76% at 50% 50%,#000 58%,transparent 100%);
+ mask-image:radial-gradient(ellipse 78% 76% at 50% 50%,#000 58%,transparent 100%)}
+.vid::after{content:"";position:absolute;inset:-6%;z-index:-1;background:radial-gradient(ellipse at center,rgba(214,178,110,.22),transparent 65%);filter:blur(20px)}
+.snd{position:absolute;left:8%;bottom:10%;width:46px;height:46px;border-radius:50%;border:1px solid var(--gold);background:rgba(11,35,30,.7);color:var(--gold2);font-size:18px;cursor:pointer}
+.when{font:400 clamp(20px,2.6vw,26px)/1.3 Figtree,sans-serif;color:var(--ink);margin:clamp(14px,2vw,22px) 0 22px}
+.when b{color:var(--gold2)}
+.es-tag{margin:-8px 0 22px;color:var(--gold2);font-size:16px}.es-tag a{color:var(--gold2)}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+</style>
+<header class="top">
+  <a class="brand" href="https://www.gocornerstone.church/"><img src="logo.png" alt="Cornerstone Church — go to our website" class="logo"></a>
+  <div class="tbtns">
+    <a class="btn line" id="hweb" href="https://www.gocornerstone.church/"><span class="lg">Visit our website</span><span class="sm">Website</span></a>
+    <button class="btn line langb" id="lang" aria-label="Ver en español"><span class="lg">🌐 <span id="lgl">Español</span></span><span class="sm" id="lgs">ES</span></button>
+    <a class="btn fill hide-sm" id="htimes" href="#times">Service times</a>
+  </div>
+</header>
+<section class="hero" id="top">
+  <p class="kicker">Christmas Eve at Cornerstone</p>
+  <h1>Don’t Miss Christmas</h1>
+  <div class="vid">
+    <video id="v" src="video.mp4" poster="poster.jpg" autoplay muted loop playsinline preload="auto" aria-label="Christmas at Cornerstone, December 24, services at 3pm, 4:30pm and 6pm"></video>
+    <button class="snd" id="snd" aria-label="Turn sound on">🔇</button>
+  </div>
+  <p class="when">Thursday, <b>December 24</b> · 3:00, 4:30 &amp; 6:00 PM · Bluffton</p>
+  <p class="es-tag">Traducción al español en los servicios de las 4:30 y 6:00 PM · <a href="#espanol">Navidad en español</a></p>
+  <div class="ctas">
+    <a class="btn fill" href="#times">Plan your visit</a>
+    <a class="btn line" href="https://www.google.com/maps/dir/?api=1&destination=1300+May+River+Rd,+Bluffton,+SC+29910">Get directions</a>
+  </div>
+</section>
+
+<style>
+.times{background:var(--bg2);border-block:1px solid var(--line)}
+.tgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.slots{list-style:none;margin:0;padding:0}
+.slots li{display:flex;align-items:center;gap:18px;padding:16px 0;border-bottom:1px solid var(--line)}
+.slots li:first-child{border-top:1px solid var(--line)}
+.slots .t{font:400 clamp(48px,7vw,76px)/1 Anton,sans-serif;color:var(--gold2);white-space:nowrap;letter-spacing:.01em}
+.slots .t small{font-size:.42em;margin-left:6px;color:var(--gold)}
+.slots .d{color:var(--mute);font-size:16px}
+.place p{margin:0 0 14px;color:var(--mute)}
+.place .hh{color:var(--gold2);font-weight:600}
+.place .addr{font:600 22px/1.35 Figtree,sans-serif;color:var(--ink)}
+.place .ctas{justify-content:flex-start;margin-top:22px}
+.slots .es{display:inline-block;white-space:nowrap;margin-top:4px;padding:2px 10px;border:1px solid var(--line);border-radius:999px;color:var(--gold2);font-size:13px}
+@media(max-width:760px){.tgrid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band times" id="times">
+  <div class="wrap tgrid">
+    <div>
+      <h2>Christmas Eve service times</h2>
+      <ul class="slots">
+        <li><span class="t">3:00<small>PM</small></span><span class="d">Thursday, Dec 24</span></li>
+        <li><span class="t">4:30<small>PM</small></span><span class="d">Thursday, Dec 24<br><span class="es">En español · Spanish translation</span></span></li>
+        <li><span class="t">6:00<small>PM</small></span><span class="d">Thursday, Dec 24<br><span class="es">En español · Spanish translation</span></span></li>
+      </ul>
+    </div>
+    <div class="place">
+      <p>Cornerstone Church · Bluffton Campus</p>
+      <p class="addr">1300 May River Rd<br>Bluffton, SC 29910</p>
+      <p class="hh">One church, one Christmas Eve: our Hilton Head family is joining us at the Bluffton campus for all three services.</p>
+      <p>Pick the service that fits your family’s Christmas Eve. Come a few minutes early, grab a seat, and let us know if it’s your first time. We’d love to meet you.</p>
+      <div class="ctas">
+        <a class="btn fill" href="https://www.google.com/maps/dir/?api=1&destination=1300+May+River+Rd,+Bluffton,+SC+29910">Get directions</a>
+        <a class="btn line" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Christmas+Eve+at+Cornerstone&dates=20261224T150000/20261224T160000&ctz=America/New_York&location=1300+May+River+Rd,+Bluffton,+SC+29910&details=Christmas+Eve+services+at+3pm,+4:30pm+and+6pm.+gocornerstone.church">Add to calendar</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.belong{text-align:center}
+.belong .lead{max-width:640px;margin:0 auto 34px;color:var(--mute)}
+.ex{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;text-align:left}
+.ex div{padding:24px;border:1px solid var(--line);border-radius:18px;background:rgba(15,45,39,.55)}
+.ex h3{font:600 26px/1.1 "Cormorant Garamond",serif;color:var(--gold2);margin:0 0 8px}
+.ex p{margin:0;color:var(--mute);font-size:16px}
+@media(max-width:760px){.ex{grid-template-columns:minmax(0,1fr)}}
+</style>
+<style>
+.esp{background:var(--bg2);border-block:1px solid var(--line)}
+.esp .inv{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr)}
+.esp .big{font:600 clamp(22px,2.6vw,28px)/1.35 Figtree,sans-serif;color:var(--ink);margin:0 0 16px}
+.esp .big b{color:var(--gold2)}
+@media(max-width:760px){.esp .inv{grid-template-columns:minmax(0,1fr)}.esp .inv img{order:-1}}
+</style>
+<section class="band esp" id="espanol" lang="es">
+  <div class="wrap inv">
+    <div>
+      <h2>Navidad en Cornerstone</h2>
+      <p class="big">Habrá traducción al español durante los servicios de las <b>4:30 PM</b> y las <b>6:00 PM</b>.</p>
+      <p>Jueves, 24 de diciembre · 1300 May River Rd, Bluffton. Nuestra familia de Hilton Head celebrará con nosotros en el campus de Bluffton. Ven como eres y trae a tu familia. ¡Te esperamos para celebrar el nacimiento de Jesús!</p>
+      <div class="ctas" style="justify-content:flex-start">
+        <a class="btn fill" href="https://www.google.com/maps/dir/?api=1&destination=1300+May+River+Rd,+Bluffton,+SC+29910">Cómo llegar</a>
+      </div>
+    </div>
+    <img src="espanol.jpg" alt="Navidad en Cornerstone: 24 de diciembre, 3:00, 4:30 y 6:00 PM, con traducción al español a las 4:30 y 6:00 PM" loading="lazy">
+  </div>
+</section>
+
+<section class="band belong">
+  <div class="wrap">
+    <h2>You belong here, whatever your story</h2>
+    <p class="lead">Whether you’re exploring faith for the first time or looking for a church to call home, we’d love to celebrate the birth of Jesus with you this Christmas Eve.</p>
+    <div class="ex">
+      <div><h3>Sing the songs you love</h3><p>Christmas carols and worship together as one church family.</p></div>
+      <div><h3>Light a candle</h3><p>A quiet moment of candlelight to remember the hope Jesus brings.</p></div>
+      <div><h3>Bring the whole family</h3><p>Come as you are. Kids, grandparents, neighbors and friends are all welcome.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.gal{background:var(--bg2);border-block:1px solid var(--line)}
+.ghead{display:flex;justify-content:space-between;align-items:end;gap:16px;margin-bottom:18px}
+.ghead h2{margin:0}
+.nav{display:flex;gap:12px;flex:none}
+.nav button{flex:none;-webkit-appearance:none;appearance:none;min-width:48px;min-height:48px;max-width:48px;max-height:48px;aspect-ratio:1}
+@media(max-width:600px){.ghead{flex-direction:column;align-items:flex-start;gap:14px}}
+.nav button{width:48px;height:48px;border-radius:50%;border:1px solid var(--gold);background:transparent;color:var(--gold2);font-size:24px;line-height:1;cursor:pointer;display:grid;place-items:center;padding:0}
+.strip{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;scrollbar-width:thin;scrollbar-color:var(--gold) transparent}
+.strip img{flex:0 0 clamp(220px,30vw,320px);aspect-ratio:1;object-fit:cover;border-radius:16px;scroll-snap-align:start;border:1px solid var(--line)}
+</style>
+<section class="band gal">
+  <div class="wrap">
+    <div class="ghead"><h2>Christmas at Cornerstone</h2><div class="nav"><button id="prev" aria-label="Previous photos">‹</button><button id="next" aria-label="Next photos">›</button></div></div>
+    <div class="strip" id="strip" tabindex="0" aria-label="Photos from Cornerstone Church at Christmas"></div>
+  </div>
+</section>
+
+<style>
+.inv{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,64px);align-items:center}
+.inv img{width:100%;border-radius:20px;border:1px solid var(--line);box-shadow:0 20px 60px rgba(0,0,0,.45)}
+.inv p{color:var(--mute);margin:0 0 22px}
+.msg{padding:18px 20px;border-left:3px solid var(--gold);background:rgba(15,45,39,.6);border-radius:0 12px 12px 0;color:var(--ink);font-style:italic;margin-bottom:18px}
+#cp{min-width:180px}
+@media(max-width:760px){.inv{grid-template-columns:minmax(0,1fr)}.inv img{max-width:420px;margin:0 auto}}
+</style>
+<section class="band" id="inv">
+  <div class="wrap inv">
+    <img src="dontmiss.jpg" alt="Don't Miss Christmas" loading="lazy">
+    <div>
+      <h2>Who are you bringing?</h2>
+      <p>Most people come to church on Christmas Eve because someone invited them. Send this to a friend, a neighbor or family member.</p>
+      <div class="msg" id="msg">Hey! Want to come to Christmas Eve at Cornerstone with me? Services are Thursday, Dec 24 at 3:00, 4:30 or 6:00 PM, at 1300 May River Rd in Bluffton.</div>
+      <button class="btn fill" id="cp">Copy invite message</button>
+    </div>
+  </div>
+</section>
+
+<style>
+footer{border-top:1px solid var(--line);padding:40px max(5vw,18px);color:var(--mute);font-size:15px}
+.fgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+footer .brand{display:block;margin-bottom:8px;font-size:32px}
+footer b{color:var(--ink);display:block;margin-bottom:4px}
+footer p{margin:0}
+@media(max-width:760px){.fgrid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<footer>
+  <div class="wrap fgrid">
+    <div><a class="brand" href="https://www.gocornerstone.church/"><img src="logo.png" alt="Cornerstone Church" class="logo flogo"></a><p>One church, two locations.<br><a href="https://www.gocornerstone.church/">gocornerstone.church</a></p></div>
+    <div><b>Sunday services</b><p>Bluffton: 9:00 + 10:45 AM, 1300 May River Rd<br>Hilton Head: 10:00 AM, 151 Gumtree Rd</p></div>
+    <div><b>Questions?</b><p>Call 843.757.3472<br>Mon–Thu · 9:00 AM–4:00 PM</p></div>
+  </div>
+</footer>
+
+<canvas id="snow" aria-hidden="true" style="position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:4"></canvas>
+<script>
+{
+  const c=document.getElementById('snow'),x=c.getContext('2d');
+  const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let W,H,dpr,flakes=[];
+  const size=()=>{dpr=Math.min(devicePixelRatio||1,2);W=innerWidth;H=innerHeight;c.width=W*dpr;c.height=H*dpr;x.setTransform(dpr,0,0,dpr,0,0)};
+  const make=(top)=>{const glitter=Math.random()<.18;return{x:Math.random()*W,y:top?Math.random()*H:-10,r:glitter?Math.random()*1.4+.6:Math.random()*1.8+.8,s:glitter?Math.random()*.3+.25:Math.random()*.45+.3,d:Math.random()*Math.PI*2,g:glitter,t:Math.random()*6}};
+  size();addEventListener('resize',size);
+  const n=Math.round(Math.min(55,W/22));for(let i=0;i<n;i++)flakes.push(make(true));
+  const draw=()=>{x.clearRect(0,0,W,H);for(const f of flakes){
+      if(!still){f.y+=f.s;f.d+=.012;f.x+=Math.sin(f.d)*.45;f.t+=.08;if(f.y>H+10||f.x<-10||f.x>W+10)Object.assign(f,make(false))}
+      if(f.g){const a=.35+.65*Math.abs(Math.sin(f.t));x.fillStyle=`rgba(241,215,156,${a})`;x.beginPath();x.arc(f.x,f.y,f.r,0,7);x.fill();
+        if(a>.85){x.strokeStyle=`rgba(255,240,200,${a*.6})`;x.lineWidth=.6;x.beginPath();x.moveTo(f.x-f.r*3,f.y);x.lineTo(f.x+f.r*3,f.y);x.moveTo(f.x,f.y-f.r*3);x.lineTo(f.x,f.y+f.r*3);x.stroke()}}
+      else{x.fillStyle='rgba(255,255,255,.5)';x.beginPath();x.arc(f.x,f.y,f.r,0,7);x.fill()}}
+    if(!still)requestAnimationFrame(draw)};
+  draw();
+}
+</script>
+<script>
+{
+  const photos=[['p01','Worship team leading Christmas songs'],['p02','Worship leader with guitar'],['p03','Candlelight on Christmas Eve'],['p04','Kids in Christmas sweaters'],['p05','Singer leading worship'],['p06','Bass player by the Christmas tree'],['p07','Christmas decorations'],['p08','Greeter in a Santa hat']];
+  const strip=document.getElementById('strip');
+  strip.innerHTML=photos.map(([f,a])=>`<img src="${f}.jpg" alt="${a}" loading="lazy">`).join('');
+  const step=d=>strip.scrollBy({left:d*(strip.clientWidth*.8),behavior:'smooth'});
+  document.getElementById('prev').addEventListener('click',()=>step(-1));
+  document.getElementById('next').addEventListener('click',()=>step(1));
+  strip.addEventListener('keydown',e=>{if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1)});
+
+  const v=document.getElementById('v'),snd=document.getElementById('snd');
+  snd.addEventListener('click',()=>{try{v.muted=!v.muted;if(!v.muted)v.play().catch(()=>{});snd.textContent=v.muted?'🔇':'🔊';snd.setAttribute('aria-label',v.muted?'Turn sound on':'Turn sound off')}catch(e){}});
+
+  const cp=document.getElementById('cp');
+  cp.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(document.getElementById('msg').textContent);cp.textContent=document.documentElement.lang==='es'?'¡Copiado! Pégalo en un mensaje':'Copied! Paste it in a text'}catch(e){cp.textContent=document.documentElement.lang==='es'?'Mantén presionado el mensaje para copiarlo':'Press and hold the message to copy'}setTimeout(()=>cp.textContent=window.__cpLabel||'Copy invite message',2600)});
+}
+</script>
+<script>
+{
+  const ES=[
+    ['#hweb .lg','Visitar nuestro sitio'],['#hweb .sm','Sitio web'],['#htimes','Horarios'],
+    ['.kicker','Navidad en Cornerstone'],['.hero h1','No te pierdas la Navidad'],
+    ['.when','Jueves, <b>24 de diciembre</b> · 3:00, 4:30 y 6:00 PM · Bluffton'],
+    ['.es-tag','Traducción al español en los servicios de las 4:30 y 6:00 PM'],
+    ['.hero .ctas .fill','Planea tu visita'],['.hero .ctas .line','Cómo llegar'],
+    ['#times h2','Horarios de los servicios de Navidad'],
+    ['.slots li:nth-child(1) .d','Jueves, 24 de dic.'],
+    ['.slots li:nth-child(2) .d','Jueves, 24 de dic.<br><span class="es">Traducción al español</span>'],
+    ['.slots li:nth-child(3) .d','Jueves, 24 de dic.<br><span class="es">Traducción al español</span>'],
+    ['.place p:nth-of-type(1)','Cornerstone Church · Campus de Bluffton'],
+    ['.place .hh','Una iglesia, una Navidad: nuestra familia de Hilton Head celebrará con nosotros en el campus de Bluffton en los tres servicios.'],
+    ['.place p:nth-of-type(4)','Escoge el servicio que mejor le funcione a tu familia. Llega unos minutos antes, busca un asiento y déjanos saber si es tu primera vez. ¡Nos encantaría conocerte!'],
+    ['.place .ctas .fill','Cómo llegar'],['.place .ctas .line','Agregar al calendario'],
+    ['.belong h2','Aquí perteneces, sin importar tu historia'],
+    ['.belong .lead','Ya sea que estés explorando la fe por primera vez o buscando una iglesia a la cual llamar hogar, nos encantaría celebrar contigo el nacimiento de Jesús esta Navidad.'],
+    ['.ex div:nth-child(1) h3','Canta los cantos que amas'],['.ex div:nth-child(1) p','Villancicos y alabanza juntos como una sola familia.'],
+    ['.ex div:nth-child(2) h3','Enciende una vela'],['.ex div:nth-child(2) p','Un momento de luz de velas para recordar la esperanza que Jesús nos trae.'],
+    ['.ex div:nth-child(3) h3','Trae a toda la familia'],['.ex div:nth-child(3) p','Ven como eres. Niños, abuelos, vecinos y amigos: todos son bienvenidos.'],
+    ['.ghead h2','Navidad en Cornerstone'],
+    ['#inv h2','¿A quién vas a invitar?'],
+    ['#inv p','La mayoría de las personas llegan a la iglesia en Navidad porque alguien las invitó. Envía esto a un amigo, vecino o familiar.'],
+    ['#msg','¡Hola! ¿Quieres venir conmigo a la Navidad en Cornerstone? Los servicios son el jueves 24 de diciembre a las 3:00, 4:30 o 6:00 PM, en 1300 May River Rd en Bluffton. ¡Habrá traducción al español a las 4:30 y 6:00 PM!'],
+    ['#cp','Copiar invitación'],
+    ['footer .fgrid>div:nth-child(1) p','Una iglesia, dos ubicaciones.<br><a href="https://www.gocornerstone.church/">gocornerstone.church</a>'],
+    ['footer .fgrid>div:nth-child(2) b','Servicios dominicales'],
+    ['footer .fgrid>div:nth-child(3) b','¿Preguntas?'],
+    ['footer .fgrid>div:nth-child(3) p','Llama al 843.757.3472<br>Lun–Jue · 9:00 AM–4:00 PM']
+  ];
+  const items=ES.map(([sel,es])=>{const el=document.querySelector(sel);return el?{el,en:el.innerHTML,es}:null}).filter(Boolean);
+  const btn=document.getElementById('lang'),lbl=document.getElementById('lgl'),lbs=document.getElementById('lgs');
+  const set=l=>{
+    for(const i of items)i.el.innerHTML=l==='es'?i.es:i.en;
+    document.documentElement.lang=l;
+    lbl.textContent=l==='es'?'English':'Español';lbs.textContent=l==='es'?'EN':'ES';
+    btn.setAttribute('aria-label',l==='es'?'View in English':'Ver en español');
+    window.__cpLabel=l==='es'?'Copiar invitación':'Copy invite message';
+    document.title=l==='es'?'Navidad en Cornerstone':'Christmas Eve at Cornerstone';
+  };
+  let cur='en';
+  btn.addEventListener('click',()=>{cur=cur==='en'?'es':'en';set(cur);try{localStorage.setItem('cc-lang',cur)}catch(e){}});
+  try{if(localStorage.getItem('cc-lang')==='es'||location.hash==='#es'){cur='es';set('es')}}catch(e){}
+}
+</script>
+</body>
+</html>
