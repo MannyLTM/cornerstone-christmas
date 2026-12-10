@@ -39,6 +39,7 @@ h2{font:600 clamp(32px,5vw,48px)/1.05 "Cormorant Garamond",serif;margin:0 0 14px
 .langb{font:700 15px Figtree,sans-serif}
 @media(max-width:600px){.lg{display:none}.sm{display:inline}.logo{height:26px}.top .btn{padding:0 12px;font-size:14px}.hide-sm{display:none}.tbtns{gap:6px}}
 .top .btn{min-height:44px;padding:0 18px;font-size:15px}
+@media(max-width:400px){.top{padding-inline:12px}.logo{height:21px}.top .btn{padding:0 10px;font-size:13px}.tbtns{gap:5px}}
 .hero{position:relative;text-align:center;padding:clamp(28px,5vw,64px) max(4vw,14px) clamp(40px,6vw,80px);background:
  radial-gradient(ellipse at 50% 40%,rgba(11,35,30,.35),var(--bg) 75%),
  url(bg.jpg) center/cover}
@@ -59,7 +60,7 @@ h2{font:600 clamp(32px,5vw,48px)/1.05 "Cormorant Garamond",serif;margin:0 0 14px
   <a class="brand" href="https://www.gocornerstone.church/"><img src="logo.png" alt="Cornerstone Church — go to our website" class="logo"></a>
   <div class="tbtns">
     <a class="btn line" id="hweb" href="https://www.gocornerstone.church/"><span class="lg">Visit our website</span><span class="sm">Website</span></a>
-    <button class="btn line langb" id="lang" aria-label="Ver en español"><span class="lg">🌐 <span id="lgl">Español</span></span><span class="sm" id="lgs">ES</span></button>
+    <button class="btn line langb" id="lang" aria-label="Ver en español"><span class="lg">🌐 <span id="lgl">Español</span></span><span class="sm" id="lgs">Español</span></button>
     <a class="btn fill hide-sm" id="htimes" href="#times">Service times</a>
   </div>
 </header>
@@ -285,14 +286,14 @@ footer p{margin:0}
   const set=l=>{
     for(const i of items)i.el.innerHTML=l==='es'?i.es:i.en;
     document.documentElement.lang=l;
-    lbl.textContent=l==='es'?'English':'Español';lbs.textContent=l==='es'?'EN':'ES';
+    lbl.textContent=l==='es'?'English':'Español';lbs.textContent=l==='es'?'English':'Español';
     btn.setAttribute('aria-label',l==='es'?'View in English':'Ver en español');
     window.__cpLabel=l==='es'?'Copiar invitación':'Copy invite message';
     document.title=l==='es'?'Navidad en Cornerstone':'Christmas Eve at Cornerstone';
   };
   let cur='en';
-  btn.addEventListener('click',()=>{cur=cur==='en'?'es':'en';set(cur);try{localStorage.setItem('cc-lang',cur)}catch(e){}});
-  try{if(localStorage.getItem('cc-lang')==='es'||location.hash==='#es'){cur='es';set('es')}}catch(e){}
+  btn.addEventListener('click',()=>{cur=cur==='en'?'es':'en';set(cur)});
+  if(location.hash==='#es'){cur='es';set('es')}
 }
 </script>
 </body>
